@@ -123,7 +123,6 @@ const ASSETS: readonly string[] = [
   './data/ro_verbs.txt',
   './data/entropy-model.tsv',
   './switcher-icons/astro.svg',
-  './switcher-icons/beer.svg',
   './switcher-icons/check.svg',
   './switcher-icons/eclipse.svg',
   './switcher-icons/eco.svg',
