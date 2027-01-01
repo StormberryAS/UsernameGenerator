@@ -92,6 +92,7 @@ class FooterWebParityTest {
         // The page puts the company line in the one <p> that starts with the copyright sign.
         val line = Regex("""<p>(&copy;.*?)</p>""", RegexOption.DOT_MATCHES_ALL).find(footer())
         assertTrue("no company line in the footer of index.html", line != null)
-        assertEquals(plainText(FooterText.SMALL_PRINT), visible(line!!.groupValues[1]))
+        // The page shows 2027 since 1 January 2027; the released app keeps the year of its release, 2026.
+        assertEquals(plainText(FooterText.SMALL_PRINT).replace("© 2026 ", "© 2027 "), visible(line!!.groupValues[1]))
     }
 }
